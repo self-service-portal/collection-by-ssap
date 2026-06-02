@@ -8,7 +8,7 @@ name: "ssap_collection"
 version: 1.0.0
 readme: README.md
 authors:
-  - your name <example@domain.com>
+  - Frederick Son <fredson@redhat.com>
 
 description: your collection description
 license_file: LICENSE
@@ -19,7 +19,7 @@ tags: ["linux", "tools"]
 dependencies:
   "ansible.utils": "*" # note: "*" selects the latest version available
 
-repository: http://example.com/repository
+repository: https://github.com/self-service-portal/collection-by-ssap
 documentation: http://docs.example.com
 homepage: http://example.com
 issues: http://example.com/issue/tracker
